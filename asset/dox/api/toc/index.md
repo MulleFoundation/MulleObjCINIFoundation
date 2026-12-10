@@ -54,7 +54,7 @@ It also defines the library version and the property-list format constant.
 #### Version
 
 ```c
-#define MULLE_OBJC_INI_FOUNDATION_VERSION  ((0UL << 20) | (1 << 8) | 0)
+#define MULLE_OBJC_INI_FOUNDATION_VERSION  ((0UL << 20) | (1 << 8) | 1)
 
 static inline unsigned int   MulleObjCIniFoundation_get_version_major( void);
 static inline unsigned int   MulleObjCIniFoundation_get_version_minor( void);
